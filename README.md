@@ -6,6 +6,7 @@
 Welcome to my GitHub! I’m passionate about **turning raw data into actionable insights** through **data cleaning, analysis, visualization, and reporting**.
 I enjoy working with **Python, SQL, and BI tools** to uncover trends that drive decision-making.
 
+---
 
 ## 🛠️ Skills & Tools
 
@@ -23,6 +24,7 @@ I enjoy working with **Python, SQL, and BI tools** to uncover trends that drive 
 
 * Git & GitHub | Jupyter Notebook | Excel (Advanced)
 
+---
 
 ## 📂 Featured Projects
 
@@ -30,12 +32,14 @@ I enjoy working with **Python, SQL, and BI tools** to uncover trends that drive 
 🔹 **[Customer Churn Analysis](https://github.com/yourusername/churn-analysis)** – Machine learning project to predict customer churn.
 🔹 **[Financial Data Analysis](https://github.com/yourusername/finance-analysis)** – Python notebooks exploring financial KPIs.
 
+---
 
 ## 📈 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername\&show_icons=true\&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername\&layout=compact\&theme=tokyonight)
 
+---
 
 ## 🤝 Let’s Connect
 
@@ -49,4 +53,5 @@ I enjoy working with **Python, SQL, and BI tools** to uncover trends that drive 
 
 ---
 
-👉 Do you want me to make this **short & recruiter-friendly** (like a portfolio landing page), or **detailed & technical** (to showcase your GitHub skills)?
+
+
